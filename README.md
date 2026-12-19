@@ -42,7 +42,7 @@
 <div align="center">
 
 <img src="assets/project-yayin.svg" width="49%" alt="Yayın — publish static sites from GitHub repositories under your own subdomain, from one Cloudflare Worker. In-house." />
-<a href="https://sosyal-studyo.pages.dev/"><img src="assets/project-sosyal-studyo.svg" width="49%" alt="Sosyal Stüdyo — social media automation: flows, contacts, bulk messages, an AI agent and content tools. Live." /></a>
+<a href="https://sosyalstudyo.afghancode.com/"><img src="assets/project-sosyal-studyo.svg" width="49%" alt="Sosyal Stüdyo — social media automation: flows, contacts, bulk messages, an AI agent and content tools. Live." /></a>
 <img src="assets/project-fy-reklam.svg" width="49%" alt="FY Reklam — studio that designs Instagram and Facebook posts, checks captions and publishes through the Meta API. In-house." />
 <a href="https://github.com/Ferhat-Yasinoglu/ferhat-yasinoglu/tree/main/botflow-mcp"><img src="assets/project-botflow-mcp.svg" width="49%" alt="botflow-mcp — Telegram chatbot funnels built by talking to a model over MCP. Open source." /></a>
 <a href="https://github.com/Ferhat-Yasinoglu/ferhat-yasinoglu/tree/main/kazi"><img src="assets/project-kazi.svg" width="49%" alt="kazi — a small Firecrawl-like scraper for personal use: web pages and PDFs to Markdown, JSON extraction with Claude, web search. Source on GitHub." /></a>
