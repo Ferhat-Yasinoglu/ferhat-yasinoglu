@@ -163,7 +163,7 @@ export const PROJELER = [
       "Flows, contacts and scores, bulk messages, growth tools, an AI agent and tools for ideas, scripts, hooks and carousels. Fully usable in local mode; a Worker adds Telegram, Instagram, WhatsApp and AI.",
     cipler: ["PWA", "D1", "Workers AI", "4 languages"],
     durum: "live",
-    link: "https://sosyalstudyo.afghancode.com/",
+    link: "https://sosyal-studyo.pages.dev/",
     sanat: "sosyal",
   },
   {
